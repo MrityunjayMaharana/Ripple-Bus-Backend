@@ -70,12 +70,11 @@
 // ─────────────────────────────────────────────────────────────────────
 // ✏️  YOUR CREDENTIALS — edit before uploading
 // ─────────────────────────────────────────────────────────────────────
-#define WIFI_SSID         "sonu"
-#define WIFI_PASSWORD     "87654321"
-#define SERVER_HOST       "10.203.133.139"   // run ipconfig to find your PC IP
-#define SERVER_PORT       4500 
-#define JWT_TOKEN         "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpZCI6IjY5YWFmMmMzNmRlNDVlMzUyMzIzZGFjNyIsImlhdCI6MTc3NTY1MjI0OSwiZXhwIjoxNzc2MjU3MDQ5fQ.hMIpTQzViWaQH4PEkbDMuilfwy-FuOz_7MWgCkH4cFk"
-#define BUS_ID            "69ab81d5ba4d132660c01991"     // MongoDB _id of the bus
+#define WIFI_SSID         "wifi name"
+#define WIFI_PASSWORD     "wifi password"
+#define SERVER_HOST       "wifi ip"   // run ipconfig to find your PC IP
+#define SERVER_PORT       server port 
+#define JWT_TOKEN         "driver authorisation token"     // MongoDB _id of the bus
 #define DEVICE_ROLE       "driver"          // "driver" or "conductor"
 #define CONDUCTOR_ROLE    "conductor"          // "driver" or "conductor"
 
